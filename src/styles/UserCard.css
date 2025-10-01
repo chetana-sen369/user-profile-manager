@@ -1,0 +1,43 @@
+.user-card {
+  background: #ffffffcc; 
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  width: 300px;
+  margin: 20px;
+  backdrop-filter: blur(8px); 
+  transition: 0.3s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #5c6bc0;
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  box-shadow: 0 4px 10px rgba(149, 139, 237, 0.4);
+}
+
+.view-button {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: #6a11cb; 
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
