@@ -1,8 +1,11 @@
 .user-list {
   display: grid;
-  grid-template-columns: repeat(4, 1fr); /* exactly 4 cards per row */
-  gap: 50px;
-  width:70vw;
-  margin-top: 50px;
-  justify-items: center;
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 40px;
+  padding: 20px;
+  justify-items: center;   
+  justify-content: center; 
+  min-height: 100vh;       
+  align-content: center;
+  box-sizing: border-box;
 }
